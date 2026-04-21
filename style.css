@@ -1,0 +1,340 @@
+.firstcol{
+    background-color: #f4f3f3;
+    width: 98%;
+    height: 450px;
+    margin-left: 13px;
+}
+
+#img1{
+    margin-left: 570px;
+    margin-right: 20px;
+    margin-top: 93px;
+    margin-bottom: 0px;
+    width:550px ; 
+    height: 300px;
+    
+}
+
+.sub{
+    margin-left: 80px;
+    margin-right: 20px;
+    margin-top: -302px;
+    margin-bottom: 0px;
+}
+
+.secondcol h3{
+    margin-left: 90px;
+    margin-right: 0px;
+    margin-top: 10px;
+    margin-bottom: 0px;
+
+}
+
+.secondcol p{
+    margin-left: 90px;
+    margin-right: 0px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+}
+
+.sofa{
+    width: 300px;
+    height: 311px;
+    background-color: #f4f3f3;
+   margin-top: 20px;
+   margin-bottom: 0px;
+   margin-left: 140px;
+   margin-right: 0px;
+}
+.sofa img{
+    margin-top: 34px;
+   margin-bottom: 32px;
+   margin-left: 41px;
+   margin-right: 0px;
+}
+.sofa h5{
+    margin-top: -18px;
+   margin-bottom: 0px;
+   margin-left: 15px;
+   margin-right: 0px;
+}
+.sofa p{
+    margin-top: -1px;
+   margin-bottom: -21px;
+   margin-left: 15px;
+   margin-right: 0px;
+}
+.sofa span{
+    margin-top: 0px;
+   margin-bottom: 0px;
+   margin-left: 217px;
+   margin-right: 0px;
+}
+
+.bed{
+    width: 300px;
+    height: 311px;
+    background-color: #f4f3f3;
+    margin-top: -312px;
+   margin-bottom: 0px;
+   margin-left: 460px;
+   margin-right: 0px;
+}
+
+.bed img{
+    margin-top: 34px;
+   margin-bottom: 32px;
+   margin-left: 41px;
+   margin-right: 0px;
+}
+.bed h5{
+    margin-top: -18px;
+   margin-bottom: 0px;
+   margin-left: 15px;
+   margin-right: 0px;
+}
+.bed p{
+    margin-top: -1px;
+   margin-bottom: -21px;
+   margin-left: 15px;
+   margin-right: 0px;
+}
+.bed span{
+    margin-top: 0px;
+   margin-bottom: 0px;
+   margin-left: 217px;
+   margin-right: 0px;
+}
+
+.chair{
+    width: 300px;
+    height: 311px;
+    background-color: #f4f3f3;
+    margin-top: -311px;
+   margin-bottom: 0px;
+   margin-left: 780px;
+   margin-right: 0px;
+}
+
+.chair img{
+    margin-top: 34px;
+   margin-bottom: 32px;
+   margin-left: 41px;
+   margin-right: 0px;
+}
+.chair h5{
+    margin-top: -18px;
+   margin-bottom: 0px;
+   margin-left: 15px;
+   margin-right: 0px;
+}
+.chair p{
+    margin-top: -1px;
+   margin-bottom: -21px;
+   margin-left: 15px;
+   margin-right: 0px;
+}
+.chair span{
+    margin-top: 0px;
+   margin-bottom: 0px;
+   margin-left: 217px;
+   margin-right: 0px;
+}
+
+.sub2 span{
+    cursor: pointer;
+    color: rgb(89, 227, 252);
+}
+
+.thirdcol{
+    background-color: #f4f3f3;
+    width: 100%;
+    height: 450px;
+    margin-top: 71px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+}
+
+.thirdcol img{
+    width:550px ; 
+    height: 300px;
+    margin-top: 75px;
+    margin-bottom: 0px;
+    margin-left: 100px;
+    margin-right: 0px;
+    
+}
+
+.thirdcol h2{
+    margin-top: -260px;
+    margin-bottom: 20px;
+    margin-left: 650px;
+    margin-right: 0px;
+}
+
+.thirdcol p{
+    margin-top: 0px;
+    margin-bottom: 20px;
+    margin-left: 650px;
+    margin-right: 0px;
+}
+
+.thirdcol button{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 650px;
+    margin-right: 0px;
+}
+
+.forthcol h2{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 460px;
+    margin-right: 0px;
+}
+
+.blog1{
+    width: 300px;
+    height: 310px;
+    background-color: rgb(255, 255, 255);
+    margin-top: 20px;
+    margin-bottom: 0px;
+    margin-left: 140px;
+    margin-right: 0px;
+    border: 1px solid ;
+}
+.blog1 img{
+    width: 100%;
+    height: 45%;
+    
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    
+}
+
+.blog1 h5{
+    margin-top: 5px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+.blog1 p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+.blog1 button{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+.blog2{
+    width: 300px;
+    height: 311px;
+    background-color: rgb(255, 255, 255);
+    margin-top: -312px;
+    margin-bottom: 0px;
+    margin-left: 460px;
+    margin-right: 0px;
+    border: 1px solid ;
+}
+
+.blog2 img{
+    width: 100%;
+    height: 45%;
+    
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    
+}
+
+.blog2 h5{
+    margin-top: 5px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+.blog2 p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+.blog2 button{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+.blog3{
+    width: 300px;
+    height: 311px;
+    background-color: rgb(255, 255, 255);
+    margin-top: -311px;
+    margin-bottom: 0px;
+    margin-left: 780px;
+    margin-right: 0px;
+    border: 1px solid ;
+    
+}
+
+.blog3 img{
+    width: 100%;
+    height: 45%;
+    
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    
+}
+
+.blog3 h5{
+    margin-top: 5px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+    
+}
+
+.blog3 p{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+.blog3 button{
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 24px;
+    margin-right: 0px;
+}
+
+
+.fifthcol{
+    margin-top: 50px;
+    margin-bottom: 0px;
+    margin-left: 100px;
+    margin-right: 0px;
+}
+.img{
+    margin-top: 50px;
+    margin-bottom: 0px;
+    margin-left: 50px;
+    margin-right: 0px; 
+}
